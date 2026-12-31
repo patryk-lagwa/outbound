@@ -11,7 +11,7 @@ A small set of Claude skills to research prospects and write outbound emails and
 | `write-email-sequence` | Write a first email that opens on a pain-led question and a follow-up that shares a resource, with later emails on request |
 | `write-linkedin-sequence` | Write a connection note, a first message that opens on a pain-led question and a follow-up that shares a resource |
 | `refine-copy` | Audit any email or DM against a checklist and rewrite what fails |
-| `reply-handler` | Classify a prospect reply and draft the answer |
+| `reply-handler` | Classify a prospect reply and draft the answer as Daniel or Miguel |
 | `push-to-lemlist` | A draft lemlist campaign from approved copy. Launches only when told to. |
 
 Typical flow: research the company, research the person, write the sequence, refine, push to lemlist.
